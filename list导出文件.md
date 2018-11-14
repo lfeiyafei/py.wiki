@@ -1,4 +1,4 @@
-`#写入txt文件`
+`#写入txt文件
 
 def text_save(filename, data):#filename为写入CSV文件的路径，data为要写入数据列表.
     file = open(filename,'a')
@@ -8,7 +8,7 @@ def text_save(filename, data):#filename为写入CSV文件的路径，data为要�
         file.write(s)
     file.close()
     print("保存文件成功") 
-
+`
 #写入csv文件
 
 import csv
