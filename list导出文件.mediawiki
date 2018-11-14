@@ -1,4 +1,4 @@
-#1.1写入txt文件
+#写入txt文件
 #filename为写入CSV文件的路径，data为要写入数据列表.
 def text_save(filename, data):
     file = open(filename,'a')
@@ -10,11 +10,10 @@ def text_save(filename, data):
     print("保存文件成功") 
 
 #1.2写入csv文件
-
 import csv
 import codecs
-
-def data_write_csv(file_name, datas):#file_name为写入CSV文件的路径，datas为要写入数据列表
+#file_name为写入CSV文件的路径，datas为要写入数据列表
+def data_write_csv(file_name, datas):
     file_csv = codecs.open(file_name,'w+','utf-8')#追加
     writer = csv.writer(file_csv, delimiter=' ', quotechar=' ', quoting=csv.QUOTE_MINIMAL)
     for data in datas:
