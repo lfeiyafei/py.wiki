@@ -1,4 +1,4 @@
-*图标，去除cmd命令行窗口，等
+* 图标，去除cmd命令行窗口，等
 pyinstaller wui.py -F -i t.ico -w
 -w可用--noconsole 代替，-i可用--icon代替
 
