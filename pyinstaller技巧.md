@@ -7,9 +7,9 @@ pyinstaller wui.py -F -i t.ico -w
 2)原因说明：https://github.com/pyinstaller/pyinstaller/issues/2714#
 3)清空图标缓存方法：
 
-cd /d %userprofile%\AppData\Local\Microsoft\Windows\Explorer``
-taskkill /f /im explorer.exe``
-attrib -h thumbcache_*.db``
-del thumbcache_*.db /a``
-start explorer``
-pause``
+> cd /d %userprofile%\AppData\Local\Microsoft\Windows\Explorer<br/>
+> taskkill /f /im explorer.exe<br/>
+> attrib -h thumbcache_*.db<br/>
+> del thumbcache_*.db /a<br/>
+> start explorer<br/>
+> pause<br/>
